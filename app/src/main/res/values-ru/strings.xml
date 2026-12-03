@@ -1,0 +1,234 @@
+<resources>
+    <string name="app_name">ToJPG</string>
+    <string name="app_tagline">Офлайн-конвертер изображений в JPG</string>
+
+    <!-- Навигация -->
+    <string name="nav_queue">Очередь</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_presets">Пресеты</string>
+    <string name="nav_info">О программе</string>
+
+    <!-- Действия и добавление файлов -->
+    <string name="action_add_photos">Фото</string>
+    <string name="action_add_files">Файлы</string>
+    <string name="action_add_folder">Папка</string>
+    <string name="action_paste_clipboard">Буфер</string>
+    <string name="action_clear_all">Очистить всё</string>
+    <string name="action_clear_completed">Очистить готовые</string>
+    <string name="action_retry_failed">Повторить с ошибками</string>
+    <string name="action_convert">Конвертировать</string>
+    <string name="action_convert_count">Конвертировать (%1$d)</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_preview">До / После</string>
+    <string name="action_open_result">Открыть JPG</string>
+    <string name="action_share_result">Поделиться</string>
+    <string name="action_remove">Удалить</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_create">Создать</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_rename">Переименовать</string>
+    <string name="action_apply">Применить</string>
+
+    <!-- Пустое состояние -->
+    <string name="empty_title">Добавьте изображения в очередь</string>
+    <string name="empty_subtitle">Выберите фото, любые файлы (HEIC, PNG, WebP, RAW, PDF, SVG, PSD, ICO), целую папку или вставьте из буфера обмена. Полностью офлайн — исходники не изменяются.</string>
+    <string name="empty_formats_caption">Формат определяется по сигнатуре содержимого (magic bytes)</string>
+
+    <!-- Очередь и сортировка -->
+    <string name="queue_summary_files">Файлов: %1$d</string>
+    <string name="queue_sort_label">Сортировка</string>
+    <string name="sort_added">По добавлению</string>
+    <string name="sort_name">По имени</string>
+    <string name="sort_format">По формату</string>
+    <string name="sort_size">По размеру</string>
+    <string name="sort_status">По статусу</string>
+    <string name="sort_savings">По экономии</string>
+    <string name="include_subfolders_title">Включая подпапки</string>
+    <string name="include_subfolders_desc">Обходить вложенные папки и молча пропускать не-изображения</string>
+
+    <!-- Статусы заданий -->
+    <string name="status_pending">Ожидает</string>
+    <string name="status_processing">В работе…</string>
+    <string name="status_done">Готово</string>
+    <string name="status_warning">С предупреждением</string>
+    <string name="status_skipped">Пропущено</string>
+    <string name="status_error">Ошибка</string>
+    <string name="status_cancelled">Отменено</string>
+    <string name="status_not_image">Не изображение</string>
+    <string name="status_unsupported">Не поддерживается</string>
+
+    <!-- Ошибки и сообщения -->
+    <string name="err_unsupported_format">Формат не поддерживается (%1$s)</string>
+    <string name="err_corrupted_file">Файл повреждён или обрезан</string>
+    <string name="err_password_protected">PDF-файл защищён паролем</string>
+    <string name="err_file_not_found">Исходный файл не найден или недоступен</string>
+    <string name="err_pixel_limit">Пропущено: изображение больше лимита (%1$d Мп)</string>
+    <string name="err_write_failed">Ошибка записи итогового файла</string>
+    <string name="err_conflict_skipped">Пропущено: файл с таким именем уже существует</string>
+    <string name="warn_clamped_65535">Уменьшено до лимита JPEG 65 535 пикс. по стороне</string>
+    <string name="warn_target_size_unreachable">Достигнут минимум качества; целевой вес не достижим</string>
+    <string name="msg_no_clipboard_image">В буфере обмена нет изображения</string>
+    <string name="msg_duplicates_skipped">Дубликаты в очереди пропущены</string>
+    <string name="msg_folder_added">Добавлено изображений из папки: %1$d</string>
+    <string name="msg_folder_empty">В выбранной папке не найдено изображений</string>
+
+    <!-- Разделы настроек -->
+    <string name="section_jpeg">Параметры JPEG</string>
+    <string name="section_transparency">Прозрачность и цвет</string>
+    <string name="section_metadata">Ориентация и метаданные</string>
+    <string name="section_resize">Изменение размера</string>
+    <string name="section_multiframe">Страницы, кадры, PDF и RAW</string>
+    <string name="section_output">Вывод и имена файлов</string>
+    <string name="section_advanced">Дополнительно и безопасность</string>
+    <string name="section_app">Оформление и язык</string>
+
+    <!-- Параметры JPEG -->
+    <string name="setting_quality">Качество</string>
+    <string name="setting_target_size_enable">Целевой размер файла</string>
+    <string name="setting_target_size_kb">Не больше (КБ)</string>
+    <string name="setting_min_quality">Минимальный порог качества</string>
+    <string name="setting_subsampling">Субдискретизация цвета</string>
+    <string name="subsampling_auto">Авто (4:4:4 при ≥90)</string>
+    <string name="setting_progressive">Прогрессивный JPEG</string>
+    <string name="setting_huffman">Оптимизация таблиц Хаффмана</string>
+    <string name="setting_encoder">Профиль кодировщика</string>
+    <string name="encoder_standard">Стандартный</string>
+    <string name="encoder_enhanced">Улучшенный</string>
+
+    <!-- Прозрачность и цвет -->
+    <string name="setting_bg_fill">Заливка прозрачного фона</string>
+    <string name="bg_white">Белый</string>
+    <string name="bg_black">Чёрный</string>
+    <string name="bg_custom">Свой HEX</string>
+    <string name="setting_grayscale">Преобразовать в оттенки серого</string>
+    <string name="setting_preserve_icc">Сохранять цветовой профиль (ICC / sRGB)</string>
+    <string name="setting_exposure">Экспозиция / HDR (%1$+.1f EV)</string>
+
+    <!-- Ориентация и метаданные -->
+    <string name="setting_auto_rotate">Автоповорот по EXIF Orientation</string>
+    <string name="setting_metadata_mode">Режим метаданных</string>
+    <string name="meta_all">Сохранить все (EXIF, XMP)</string>
+    <string name="meta_no_gps">Всё, кроме геолокации (GPS)</string>
+    <string name="meta_strip">Удалить все метаданные</string>
+    <string name="setting_preserve_dates">Сохранить даты исходного файла</string>
+
+    <!-- Изменение размера -->
+    <string name="resize_none">Без изменения</string>
+    <string name="resize_long_edge">По длинной стороне</string>
+    <string name="resize_width">По ширине</string>
+    <string name="resize_height">По высоте</string>
+    <string name="resize_percent">В процентах</string>
+    <string name="resize_fit_box">Вписать в рамку W×H</string>
+    <string name="setting_no_upscale">Не увеличивать меньшие изображения</string>
+    <string name="setting_width_px">Ширина (пикс.)</string>
+    <string name="setting_height_px">Высота (пикс.)</string>
+    <string name="setting_pixels">Пиксели</string>
+    <string name="setting_percent">Проценты</string>
+
+    <!-- Многокадровые / Вектор / RAW -->
+    <string name="setting_pages_mode">Многостраничные и анимация</string>
+    <string name="pages_first">Только первый кадр / страница</string>
+    <string name="pages_all">Все кадры / страницы (_p001…)</string>
+    <string name="pages_range">Диапазон (например, 1-3,5)</string>
+    <string name="setting_page_range_hint">Например: 1-3,5</string>
+    <string name="setting_vector_dpi">DPI растеризации PDF / SVG</string>
+    <string name="setting_raw_preview">RAW: быстрое встроенное превью</string>
+
+    <!-- Вывод -->
+    <string name="setting_output_dest">Папка вывода</string>
+    <string name="output_gallery">Галерея (Pictures/ToJPG)</string>
+    <string name="output_folder">Выбранная папка (SAF)</string>
+    <string name="output_pick_folder">Выбрать папку вывода</string>
+    <string name="output_folder_not_selected">Папка пока не выбрана</string>
+    <string name="setting_keep_subfolders">Сохранять структуру подпапок</string>
+    <string name="setting_filename_template">Шаблон имени файла</string>
+    <string name="setting_template_vars">Переменные: {name} {ext} {n} {date} {width} {height} {quality}</string>
+    <string name="setting_extension">Расширение файла</string>
+    <string name="setting_conflict">При конфликте имён</string>
+    <string name="conflict_rename">Добавить суффикс (_1, _2…)</string>
+    <string name="conflict_overwrite">Перезаписать</string>
+    <string name="conflict_skip">Пропустить</string>
+    <string name="setting_delete_originals">Удалять исходники после успеха</string>
+    <string name="setting_delete_originals_warning">Применяется только к доступным файлам SAF; требуется подтверждение перед стартом</string>
+    <string name="confirm_delete_title">Удалить исходники после конвертации?</string>
+    <string name="confirm_delete_body">Успешно сконвертированные исходные файлы будут удалены там, где это разрешено системой. Продолжить?</string>
+
+    <!-- Дополнительно -->
+    <string name="setting_threads">Потоков обработки (%1$d)</string>
+    <string name="setting_pixel_limit">Лимит пикселей (%1$d Мп)</string>
+    <string name="setting_theme">Тема оформления</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="setting_language">Язык интерфейса</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_english">English</string>
+
+    <!-- Предпросмотр -->
+    <string name="preview_title">Сравнение «До / После»</string>
+    <string name="preview_before">ДО</string>
+    <string name="preview_after">ПОСЛЕ JPG</string>
+    <string name="preview_drag_hint">Двигайте шторку • Масштаб 100% по кнопке или жестом</string>
+    <string name="preview_estimated_size">Вес JPG: %1$s</string>
+    <string name="preview_calculating">Расчёт…</string>
+    <string name="preview_zoom_fit">Вписать</string>
+    <string name="preview_zoom_100">100%</string>
+
+    <!-- Пресеты -->
+    <string name="presets_builtin">Встроенные пресеты</string>
+    <string name="presets_custom">Пользовательские пресеты</string>
+    <string name="preset_max_quality">Максимальное качество</string>
+    <string name="preset_max_quality_desc">Качество 100, 4:4:4, метаданные без GPS</string>
+    <string name="preset_web">Для веба</string>
+    <string name="preset_web_desc">Качество 82, прогрессивный, сторона 2048 px, без метаданных</string>
+    <string name="preset_messenger">Для почты и мессенджеров</string>
+    <string name="preset_messenger_desc">Качество 75, сторона 1600 px, без GPS</string>
+    <string name="preset_min_size">Минимальный размер</string>
+    <string name="preset_min_size_desc">Целевой размер ≤ 300 КБ (бинарный поиск качества)</string>
+    <string name="preset_save_current">Сохранить текущие настройки</string>
+    <string name="preset_name_hint">Название пресета</string>
+    <string name="preset_export_json">Экспорт JSON</string>
+    <string name="preset_import_json">Импорт JSON</string>
+    <string name="preset_json_copied">JSON пресетов скопирован в буфер обмена</string>
+    <string name="preset_json_imported">Импортировано пресетов: %1$d</string>
+    <string name="preset_json_invalid">Некорректный формат JSON</string>
+    <string name="preset_empty_custom">Пользовательских пресетов пока нет. Сохраните текущие настройки выше.</string>
+
+    <!-- Отчёт -->
+    <string name="report_title">Отчёт о конвертации</string>
+    <string name="report_success">Успешно</string>
+    <string name="report_warnings">С предупр.</string>
+    <string name="report_skipped">Пропущено</string>
+    <string name="report_errors">Ошибок</string>
+    <string name="report_total_before">Вес до</string>
+    <string name="report_total_after">Вес после</string>
+    <string name="report_saved">Экономия</string>
+    <string name="report_duration">Время</string>
+    <string name="report_copy">Скопировать отчёт</string>
+    <string name="report_export_csv">Сохранить лог (CSV)</string>
+    <string name="report_open_gallery">Открыть Галерею</string>
+    <string name="report_copied">Отчёт скопирован в буфер обмена</string>
+
+    <!-- О программе и форматы -->
+    <string name="about_title">О программе ToJPG</string>
+    <string name="about_offline_badge">100% ОФЛАЙН • БЕЗ ТЕЛЕМЕТРИИ • БЕЗ ОБЛАКА</string>
+    <string name="about_desc">Пакетный и одиночный конвертер изображений в JPG. Определение форматов выполняется по сигнатуре содержимого, с корректной ориентацией, заливкой прозрачности и гибким управлением метаданными.</string>
+    <string name="about_formats_title">Поддерживаемые входные форматы</string>
+    <string name="about_logs_title">Журнал сеанса</string>
+    <string name="about_logs_empty">В текущем сеансе пока нет событий конвертации.</string>
+    <string name="about_licenses_title">Компоненты с открытым кодом</string>
+    <string name="fmt_group_raster">Базовые растровые</string>
+    <string name="fmt_group_modern">Современные форматы</string>
+    <string name="fmt_group_jpeg">Пересжатие JPEG</string>
+    <string name="fmt_group_raw">RAW-камер</string>
+    <string name="fmt_group_layered">Многослойные</string>
+    <string name="fmt_group_vector">Векторные и документы</string>
+    <string name="fmt_group_other">Прочие растровые</string>
+
+    <!-- Описания для доступности -->
+    <string name="cd_app_logo">Логотип ToJPG</string>
+    <string name="cd_empty_illustration">Иллюстрация фотолаборатории</string>
+    <string name="cd_thumbnail">Миниатюра изображения</string>
+    <string name="cd_toggle_advanced">Показать или скрыть дополнительные настройки</string>
+</resources>

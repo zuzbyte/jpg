@@ -1,0 +1,234 @@
+<resources>
+    <string name="app_name">ToJPG</string>
+    <string name="app_tagline">Offline Batch Image Converter</string>
+
+    <!-- Navigation -->
+    <string name="nav_queue">Queue</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_info">About</string>
+
+    <!-- Top Actions & Adding Files -->
+    <string name="action_add_photos">Photos</string>
+    <string name="action_add_files">Files</string>
+    <string name="action_add_folder">Folder</string>
+    <string name="action_paste_clipboard">Clipboard</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="action_clear_completed">Clear completed</string>
+    <string name="action_retry_failed">Retry failed</string>
+    <string name="action_convert">Convert</string>
+    <string name="action_convert_count">Convert (%1$d)</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_preview">Compare</string>
+    <string name="action_open_result">Open JPG</string>
+    <string name="action_share_result">Share</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+    <string name="action_create">Create</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_apply">Apply</string>
+
+    <!-- Empty State -->
+    <string name="empty_title">Ready for conversion</string>
+    <string name="empty_subtitle">Pick photos, files (HEIC, PNG, WebP, RAW, PDF, SVG, PSD, ICO), a whole folder, or paste from clipboard. 100% offline — source files stay untouched.</string>
+    <string name="empty_formats_caption">Detected automatically by file signature</string>
+
+    <!-- Queue & Sort -->
+    <string name="queue_summary_files">%1$d files</string>
+    <string name="queue_sort_label">Sort</string>
+    <string name="sort_added">Order added</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_format">Format</string>
+    <string name="sort_size">File size</string>
+    <string name="sort_status">Status</string>
+    <string name="sort_savings">Savings</string>
+    <string name="include_subfolders_title">Include subfolders</string>
+    <string name="include_subfolders_desc">Recursively scan nested folders and skip non-image files automatically</string>
+
+    <!-- Job Statuses -->
+    <string name="status_pending">Pending</string>
+    <string name="status_processing">Converting…</string>
+    <string name="status_done">Done</string>
+    <string name="status_warning">Warning</string>
+    <string name="status_skipped">Skipped</string>
+    <string name="status_error">Error</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_not_image">Not an image</string>
+    <string name="status_unsupported">Unsupported</string>
+
+    <!-- Conversion Errors -->
+    <string name="err_unsupported_format">Unsupported format (%1$s)</string>
+    <string name="err_corrupted_file">Corrupted or truncated image file</string>
+    <string name="err_password_protected">PDF file is password-protected</string>
+    <string name="err_file_not_found">Source file not found or inaccessible</string>
+    <string name="err_pixel_limit">Skipped: exceeds limit (%1$d MP)</string>
+    <string name="err_write_failed">Failed to save output file</string>
+    <string name="err_conflict_skipped">Skipped: target file already exists</string>
+    <string name="warn_clamped_65535">Resized to fit JPEG 65,535 px side limit</string>
+    <string name="warn_target_size_unreachable">Minimum quality reached; result exceeds target size</string>
+    <string name="msg_no_clipboard_image">No image found in clipboard</string>
+    <string name="msg_duplicates_skipped">Duplicate files were skipped</string>
+    <string name="msg_folder_added">Added %1$d images from folder</string>
+    <string name="msg_folder_empty">No supported images found in folder</string>
+
+    <!-- Settings Sections -->
+    <string name="section_jpeg">JPEG Quality &amp; Encoding</string>
+    <string name="section_transparency">Transparency &amp; Color</string>
+    <string name="section_metadata">Orientation &amp; Metadata</string>
+    <string name="section_resize">Resize</string>
+    <string name="section_multiframe">Multi-frame, PDF &amp; Vector</string>
+    <string name="section_output">Output &amp; Naming</string>
+    <string name="section_advanced">Advanced &amp; Safety</string>
+    <string name="section_app">Appearance &amp; Language</string>
+
+    <!-- JPEG Settings -->
+    <string name="setting_quality">Quality</string>
+    <string name="setting_target_size_enable">Target file size mode</string>
+    <string name="setting_target_size_kb">Max size (KB)</string>
+    <string name="setting_min_quality">Minimum quality floor</string>
+    <string name="setting_subsampling">Chroma subsampling</string>
+    <string name="subsampling_auto">Auto (4:4:4 at ≥90)</string>
+    <string name="setting_progressive">Progressive JPEG</string>
+    <string name="setting_huffman">Optimize Huffman tables</string>
+    <string name="setting_encoder">Encoder profile</string>
+    <string name="encoder_standard">Standard</string>
+    <string name="encoder_enhanced">Enhanced</string>
+
+    <!-- Transparency & Color -->
+    <string name="setting_bg_fill">Alpha background fill</string>
+    <string name="bg_white">White</string>
+    <string name="bg_black">Black</string>
+    <string name="bg_custom">Custom HEX</string>
+    <string name="setting_grayscale">Convert to grayscale</string>
+    <string name="setting_preserve_icc">Preserve color profile (ICC / sRGB)</string>
+    <string name="setting_exposure">HDR / Exposure (%1$+.1f EV)</string>
+
+    <!-- Orientation & Metadata -->
+    <string name="setting_auto_rotate">Auto-rotate by EXIF Orientation</string>
+    <string name="setting_metadata_mode">Metadata policy</string>
+    <string name="meta_all">Keep all (EXIF, XMP)</string>
+    <string name="meta_no_gps">Keep all except GPS (default)</string>
+    <string name="meta_strip">Strip all metadata</string>
+    <string name="setting_preserve_dates">Preserve original file timestamps</string>
+
+    <!-- Resize -->
+    <string name="resize_none">Original size</string>
+    <string name="resize_long_edge">Long edge (px)</string>
+    <string name="resize_width">Width (px)</string>
+    <string name="resize_height">Height (px)</string>
+    <string name="resize_percent">Percentage (%)</string>
+    <string name="resize_fit_box">Fit inside W×H</string>
+    <string name="setting_no_upscale">Do not upscale smaller images</string>
+    <string name="setting_width_px">Width (px)</string>
+    <string name="setting_height_px">Height (px)</string>
+    <string name="setting_pixels">Pixels</string>
+    <string name="setting_percent">Percent</string>
+
+    <!-- Multi-frame / Vector / RAW -->
+    <string name="setting_pages_mode">Multi-page / animation</string>
+    <string name="pages_first">First frame / page only</string>
+    <string name="pages_all">All frames / pages (_p001…)</string>
+    <string name="pages_range">Custom range (e.g. 1-3,5)</string>
+    <string name="setting_page_range_hint">e.g. 1-3,5</string>
+    <string name="setting_vector_dpi">PDF / SVG raster DPI</string>
+    <string name="setting_raw_preview">RAW: fast embedded preview</string>
+
+    <!-- Output -->
+    <string name="setting_output_dest">Output destination</string>
+    <string name="output_gallery">Gallery (Pictures/ToJPG)</string>
+    <string name="output_folder">Custom folder (SAF)</string>
+    <string name="output_pick_folder">Choose output folder</string>
+    <string name="output_folder_not_selected">No folder selected yet</string>
+    <string name="setting_keep_subfolders">Preserve subfolder structure</string>
+    <string name="setting_filename_template">Filename template</string>
+    <string name="setting_template_vars">Variables: {name} {ext} {n} {date} {width} {height} {quality}</string>
+    <string name="setting_extension">File extension</string>
+    <string name="setting_conflict">Name conflict</string>
+    <string name="conflict_rename">Add suffix (_1, _2…)</string>
+    <string name="conflict_overwrite">Overwrite</string>
+    <string name="conflict_skip">Skip</string>
+    <string name="setting_delete_originals">Delete source files after success</string>
+    <string name="setting_delete_originals_warning">Only applies to writable SAF files; requires confirmation before starting</string>
+    <string name="confirm_delete_title">Delete originals after conversion?</string>
+    <string name="confirm_delete_body">Original files that convert successfully will be removed where allowed. Continue?</string>
+
+    <!-- Advanced & Safety -->
+    <string name="setting_threads">Worker threads (%1$d)</string>
+    <string name="setting_pixel_limit">Max pixel limit (%1$d MP)</string>
+    <string name="setting_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_language">Interface language</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_english">English</string>
+
+    <!-- Preview Dialog -->
+    <string name="preview_title">Before / After Comparison</string>
+    <string name="preview_before">BEFORE</string>
+    <string name="preview_after">AFTER JPG</string>
+    <string name="preview_drag_hint">Drag curtain • Pinch or toggle 100% zoom</string>
+    <string name="preview_estimated_size">Est. JPG: %1$s</string>
+    <string name="preview_calculating">Calculating…</string>
+    <string name="preview_zoom_fit">Fit</string>
+    <string name="preview_zoom_100">100%</string>
+
+    <!-- Presets -->
+    <string name="presets_builtin">Built-in Presets</string>
+    <string name="presets_custom">Custom Presets</string>
+    <string name="preset_max_quality">Maximum Quality</string>
+    <string name="preset_max_quality_desc">Quality 100, 4:4:4, keep metadata except GPS</string>
+    <string name="preset_web">For Web</string>
+    <string name="preset_web_desc">Quality 82, progressive, 2048px long edge, strip metadata</string>
+    <string name="preset_messenger">Mail &amp; Messengers</string>
+    <string name="preset_messenger_desc">Quality 75, 1600px long edge, no GPS</string>
+    <string name="preset_min_size">Minimum Size</string>
+    <string name="preset_min_size_desc">Target size ≤ 300 KB via binary search</string>
+    <string name="preset_save_current">Save current settings as preset</string>
+    <string name="preset_name_hint">Preset name</string>
+    <string name="preset_export_json">Export JSON</string>
+    <string name="preset_import_json">Import JSON</string>
+    <string name="preset_json_copied">Presets JSON copied to clipboard</string>
+    <string name="preset_json_imported">Imported %1$d preset(s)</string>
+    <string name="preset_json_invalid">Invalid JSON format</string>
+    <string name="preset_empty_custom">No custom presets yet. Save your active configuration above.</string>
+
+    <!-- Report -->
+    <string name="report_title">Conversion Report</string>
+    <string name="report_success">Success</string>
+    <string name="report_warnings">Warnings</string>
+    <string name="report_skipped">Skipped</string>
+    <string name="report_errors">Errors</string>
+    <string name="report_total_before">Before</string>
+    <string name="report_total_after">After</string>
+    <string name="report_saved">Saved</string>
+    <string name="report_duration">Time</string>
+    <string name="report_copy">Copy report</string>
+    <string name="report_export_csv">Export CSV log</string>
+    <string name="report_open_gallery">Open Gallery</string>
+    <string name="report_copied">Report copied to clipboard</string>
+
+    <!-- About & Formats -->
+    <string name="about_title">About ToJPG</string>
+    <string name="about_offline_badge">100% OFFLINE • NO TELEMETRY • NO UPLOADS</string>
+    <string name="about_desc">Batch and single image converter to JPG. Format detection runs strictly on file magic bytes, preserving accurate orientation, color, and chosen metadata while keeping originals untouched.</string>
+    <string name="about_formats_title">Supported Input Formats</string>
+    <string name="about_logs_title">Session Log</string>
+    <string name="about_logs_empty">No conversion events recorded in this session yet.</string>
+    <string name="about_licenses_title">Open Source Components</string>
+    <string name="fmt_group_raster">Core Raster</string>
+    <string name="fmt_group_modern">Modern Formats</string>
+    <string name="fmt_group_jpeg">JPEG Re-encoding</string>
+    <string name="fmt_group_raw">Camera RAW</string>
+    <string name="fmt_group_layered">Layered &amp; Composite</string>
+    <string name="fmt_group_vector">Vector &amp; Documents</string>
+    <string name="fmt_group_other">Other Raster</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_app_logo">ToJPG application logo</string>
+    <string name="cd_empty_illustration">Studio film frames illustration</string>
+    <string name="cd_thumbnail">Image thumbnail</string>
+    <string name="cd_toggle_advanced">Toggle advanced settings</string>
+</resources>

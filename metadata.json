@@ -1,0 +1,6 @@
+{
+  "name": "ToJPG",
+  "description": "Offline batch image converter to JPG with magic-bytes format detection, quality and target-size tuning, EXIF/GPS options, presets, and before/after preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
